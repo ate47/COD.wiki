@@ -1,0 +1,119 @@
+## Maps with game mode per title
+
+To get map information, this API query give map information for a title:
+
+**URI**
+
+`https://my.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gameType/mp/communityMapData/availability`
+
+**Params**
+
+- `title`: Game title, ex: `bo4`
+
+**Return schema**
+
+```javascript
+{
+  "status": "success|error",
+  "data": {
+    "mapName": [
+        "gameModeName"
+    ]
+  }
+}
+```
+- `mapName`: id of the map
+- `gameModeName`: available mode for this map
+
+## Get map data
+
+You can get map data
+
+**URI**
+
+`https://www.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gameType/mp/map/${map}/mode/${gamemode}/communityMapData`
+
+**Params**
+
+- `title`: Game title, ex: `bo4`
+- `map`: Map id
+- `gamemode`: Gamemode id (**not the mode, the gamemode, example: koth**
+
+
+**Return schema**
+
+```javascript
+{
+  "status": "success|error",
+  "data": {
+    "map": {
+      "mapId": "mapName",
+      "imageUrl": "mapImageUrl",
+      "left": mapImageLocationLeft,
+      "right": mapImageLocationRight,
+      "top": mapImageLocationTop,
+      "bottom": mapImageLocationBottom,
+      "rotation": null
+    },
+    "mode": "gamemode",
+    "matchesCount": matchesCount,
+    "scale": mapImageScale",
+    "yShift": mapImageYShift",
+    "xShift": mapImageXShift",
+    "histogramWidth": histogramWidth,
+    "histogramHeight": histogramHeight,
+    "date": lastDataTimestamp,
+    "simpleHistogramLayers": { "kills": [[killMatrix]] }
+  }
+}
+```
+- `mapName`: map id, same as the URI param
+- `gamemode`: game mode, same as the URI param
+- `lastDataTimestamp`: date of the returned data
+- `matchesCount`: count of matches on this map before lastDataTimestamp
+- `mapImageUrl`: url of the minimap image
+- `mapImageScale`: scale of the minimap image
+- `mapImageYShift`: scaled y shift of the image
+- `mapImageXShift`: scaled x shift of the image
+- `mapImageLocationLeft`: scaled location of the left of the image
+- `mapImageLocationRight`: scaled location of the right of the image
+- `mapImageLocationTop`: scaled location of the top of the image
+- `mapImageLocationBottom`: scaled location of the bottom of the image
+- `killMatrix`: matrix of kills, probably (i,j) = pixel (x,y)
+- `histogramWidth`: ???
+- `histogramHeight`: ???
+
+
+## Map image
+
+**URI**
+
+`https://www.callofduty.com/cdn/app/base-maps/${title}/${map}.jpg`
+
+**Params**
+
+- `title`: Game title, ex: `bo4`
+- `map`: Map id
+
+**Example**
+
+![Militia BO4](https://www.callofduty.com/cdn/app/base-maps/bo4/mp_militia.jpg)
+
+## Minmap image
+
+**URI**
+
+`https://www.callofduty.com/cdn/app/maps/${title}/${imageURL}` 
+
+**Params**
+
+- `title`: Game title, ex: `bo4`
+- `imageURL`: Minimap image url, `mapImageUrl` in [Get map data](#get-map-data)
+
+**Example**
+
+![Militia BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_militia-inverted.jpg)
+
+## Stats
+
+See profile stats to get minimap stats
