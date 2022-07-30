@@ -114,7 +114,7 @@ https://www.callofduty.com/cdn/app/base-maps/${title}/${map}.jpg
 https://www.callofduty.com/cdn/app/base-maps/bo4/mp_urban_alt.jpg
 ```
 
-![Militia BO4](https://www.callofduty.com/cdn/app/base-maps/bo4/mp_urban_alt.jpg)
+![Arsenal sandstorm BO4](https://www.callofduty.com/cdn/app/base-maps/bo4/mp_urban_alt.jpg)
 
 ## Minmap image
 
@@ -135,7 +135,17 @@ https://www.callofduty.com/cdn/app/maps/${title}/${imageURL}
 https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban-inverted.jpg
 ```
 
-![Militia BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban-inverted.jpg)
+![Arsenal sandstorm BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban-inverted.jpg)
+
+
+For some reasons, some maps have the -inverted suffix
+
+```
+https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban.jpg
+
+```
+
+![Arsenal sandstorm not inverted BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban.jpg)
 
 ## Stats
 
