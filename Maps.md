@@ -116,4 +116,4 @@ You can get map data
 
 ## Stats
 
-See profile stats to get minimap stats
+See profile stats to get map stats per profile.
