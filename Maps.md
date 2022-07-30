@@ -4,7 +4,9 @@ To get map information, this API query give map information for a title:
 
 **URI**
 
-`https://my.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gameType/mp/communityMapData/availability`
+```
+https://my.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gameType/mp/communityMapData/availability
+```
 
 **Params**
 
@@ -31,7 +33,9 @@ You can get map data
 
 **URI**
 
-`https://www.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gameType/mp/map/${map}/mode/${gamemode}/communityMapData`
+```
+https://www.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gameType/mp/map/${map}/mode/${gamemode}/communityMapData
+```
 
 **Params**
 
@@ -88,7 +92,9 @@ You can get map data
 
 **URI**
 
-`https://www.callofduty.com/cdn/app/base-maps/${title}/${map}.jpg`
+```
+https://www.callofduty.com/cdn/app/base-maps/${title}/${map}.jpg
+```
 
 **Params**
 
@@ -103,7 +109,9 @@ You can get map data
 
 **URI**
 
-`https://www.callofduty.com/cdn/app/maps/${title}/${imageURL}` 
+```
+https://www.callofduty.com/cdn/app/maps/${title}/${imageURL}
+```
 
 **Params**
 
