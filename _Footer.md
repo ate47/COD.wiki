@@ -1,0 +1,1 @@
+This is an unofficial API documentation, I do not own any of the resources described in this Wiki.
