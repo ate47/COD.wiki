@@ -103,6 +103,10 @@ https://www.callofduty.com/cdn/app/base-maps/${title}/${map}.jpg
 
 **Example**
 
+```
+https://www.callofduty.com/cdn/app/base-maps/bo4/mp_militia.jpg
+```
+
 ![Militia BO4](https://www.callofduty.com/cdn/app/base-maps/bo4/mp_militia.jpg)
 
 ## Minmap image
@@ -119,6 +123,10 @@ https://www.callofduty.com/cdn/app/maps/${title}/${imageURL}
 - `imageURL`: Minimap image url, `mapImageUrl` in [Get map data](#get-map-data)
 
 **Example**
+
+```
+https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_militia-inverted.jpg
+```
 
 ![Militia BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_militia-inverted.jpg)
 
