@@ -27,6 +27,10 @@ https://my.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/game
 - `mapName`: id of the map
 - `gameModeName`: available mode for this map
 
+**Example**
+
+https://my.callofduty.com/api/papi-client/ce/v1/title/bo4/platform/xbl/gameType/mp/communityMapData/availability
+
 ## Get map data
 
 You can get map data
@@ -87,6 +91,9 @@ https://www.callofduty.com/api/papi-client/ce/v1/title/${title}/platform/xbl/gam
 - `histogramWidth`: ???
 - `histogramHeight`: ???
 
+**Example**
+
+https://www.callofduty.com/api/papi-client/ce/v1/title/bo4/platform/xbl/gameType/mp/map/mp_urban_alt/mode/tdm/communityMapData
 
 ## Map image
 
@@ -104,10 +111,10 @@ https://www.callofduty.com/cdn/app/base-maps/${title}/${map}.jpg
 **Example**
 
 ```
-https://www.callofduty.com/cdn/app/base-maps/bo4/mp_militia.jpg
+https://www.callofduty.com/cdn/app/base-maps/bo4/mp_urban_alt.jpg
 ```
 
-![Militia BO4](https://www.callofduty.com/cdn/app/base-maps/bo4/mp_militia.jpg)
+![Militia BO4](https://www.callofduty.com/cdn/app/base-maps/bo4/mp_urban_alt.jpg)
 
 ## Minmap image
 
@@ -125,10 +132,10 @@ https://www.callofduty.com/cdn/app/maps/${title}/${imageURL}
 **Example**
 
 ```
-https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_militia-inverted.jpg
+https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban-inverted.jpg
 ```
 
-![Militia BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_militia-inverted.jpg)
+![Militia BO4 Minimap](https://www.callofduty.com/cdn/app/maps/bo4/hud_minimap_mp_urban-inverted.jpg)
 
 ## Stats
 
